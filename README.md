@@ -7,9 +7,10 @@ MusashiNoKen_2026FixVer.ips
 
 增加內容:
 [ 劍道模式 ] 
-1.可對戰電腦
-2.按SELECT可換隊使用
-3.按SELECT可可電腦對戰電腦
+1.可對戰電腦  1P vs COM
+2.按SELECT可換隊使用 COM vs 1P
+3.按SELECT可可電腦對戰電腦 COM vs COM
 
 [ 過關模式 ]
-在標題畫面同時按方向鍵 "左"加"上"，再按下SELECT，可變成無敵模式。
+在標題畫面同時按方向鍵 "左"加"上"，
+再按下START，可變成無敵模式。
