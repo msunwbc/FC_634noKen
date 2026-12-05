@@ -2,6 +2,9 @@
 六三四之劍
 2026 修改版
 
+IPS檔
+MusashiNoKen_2026FixVer.ips
+
 增加內容:
 [ 劍道模式 ] 
 1.可對戰電腦
