@@ -18,7 +18,7 @@ MusashiNoKen_2026FixVer.ips<br>
 再按下START，可變成無敵模式。<br>
  <br>
 [ 劍道模式 ] <br>
-<img width="500" height="480" alt="螢幕擷取畫面 2026-12-12 044923" src="https://github.com/user-attachments/assets/36edb970-7d36-4b68-9419-57513db631c1" />
+<img width="500" height="480" alt="螢幕擷取畫面 2026-12-12 044923" src="https://github.com/user-attachments/assets/36edb970-7d36-4b68-9419-57513db631c1" /> <br>
 增加了以前沒有的功能!<br>
 1.可對戰電腦  1P vs COM<br>
 2.按SELECT可換隊使用 COM vs 1P<br>
