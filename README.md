@@ -22,5 +22,5 @@ MusashiNoKen_2026FixVer.ips<br>
 增加了以前沒有的功能!<br>
 1.可對戰電腦  1P vs COM<br>
 2.按SELECT可換隊使用 COM vs 1P<br>
-3.按SELECT可可電腦對戰電腦 COM vs COM<br>
+3.按SELECT可電腦對戰電腦 COM vs COM<br>
 <br>
