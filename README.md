@@ -1,4 +1,4 @@
-<img width="991" height="935" alt="螢幕擷取畫面 2026-12-12 044728" src="https://github.com/user-attachments/assets/96a76a10-ed35-44e2-908f-dee888904000" />
+<img width="500" height="480" alt="螢幕擷取畫面 2026-12-12 044728" src="https://github.com/user-attachments/assets/96a76a10-ed35-44e2-908f-dee888904000" />
 
 
 1986 ファミコン<br>
