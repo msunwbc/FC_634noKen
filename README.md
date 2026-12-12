@@ -1,10 +1,9 @@
+# 1986 ファミコン<br>
+# 六三四の剣 ただいま修行中<br>
+# 任天堂紅白機 六三四之劍<br>
+# 2026 修改版<br>
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-12 044728" src="https://github.com/user-attachments/assets/96a76a10-ed35-44e2-908f-dee888904000" />
 
-
-1986 ファミコン<br>
-六三四の剣 ただいま修行中<br>
-任天堂紅白機 六三四之劍<br>
-2026 修改版<br>
 
 IPS檔<br>
 MusashiNoKen_2026FixVer.ips<br>
