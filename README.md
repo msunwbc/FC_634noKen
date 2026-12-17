@@ -23,3 +23,5 @@ MusashiNoKen_2026FixVer.ips<br>
 2.按SELECT可換隊使用 COM vs 1P<br>
 3.按SELECT可電腦對戰電腦 COM vs COM<br>
 <br>
+六三四の剣 2026fix Ver.1.2<br>
+本次修正了COM vs 1P 的COM AI<br>
